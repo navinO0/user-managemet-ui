@@ -12,6 +12,8 @@
   },
   "dependencies": {
     "js-cookie": "^3.0.5",
-    "axios": "^1.6.0"
+    "axios": "^1.6.0",
+    "ua-parser-js": "^1.0.37",
+    "@fingerprintjs/fingerprintjs": "^4.2.1"
   }
 }
